@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# Streamlit and IDE
+.streamlit/secrets.toml
+.vscode/
+
+# Generated runtime data
+output/*.mp4
+
+# Unverified lane-model research and large downloaded checkpoints
+models/lane/third_party/
+models/lane/*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
